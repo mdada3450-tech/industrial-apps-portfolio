@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#123b62"/>
+      <stop offset="1" stop-color="#071a2d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffe36e"/>
+      <stop offset="1" stop-color="#f5a900"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="24" fill="url(#bg)"/>
+  <path d="M12 46 64 20l52 26-52 26z" fill="url(#gold)" stroke="#fff0ad" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M34 58v19c17 15 43 15 60 0V58L64 73z" fill="#f5b923" stroke="#ffe99a" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M115 47v30" stroke="#ffe36e" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="115" cy="82" r="5" fill="#ffe36e"/>
+  <path d="M45 96h38" stroke="#5bd5ef" stroke-width="4" stroke-linecap="round"/>
+  <text x="64" y="115" fill="#e9f7ff" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle" letter-spacing="2">DZ</text>
+</svg>
